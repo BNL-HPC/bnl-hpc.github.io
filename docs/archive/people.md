@@ -2,8 +2,9 @@
 
 ## Staff
 
-- Dr. Dennis Bollweg | [:octicons-mark-github-16:](https://github.com/dbollweg) | 2022-2025
-- Dr. Matteo Turilli | [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/mturilli) [:octicons-mark-github-16:](https://github.com/mturilli) | 2021-2025 (BNL; CSD: 2024-2025)
+- Dr. Kwangmin Yu | [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/kwangmin-yu-09167462) [:octicons-mark-github-16:](https://github.com/yukwangmin) | 2016-2026
+- Dr. Dennis Bollweg | [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/dennis-bollweg-7595b820b) [:octicons-mark-github-16:](https://github.com/dbollweg) | 2022-2025
+- Dr. Matteo Turilli | [:fontawesome-brands-linkedin:](https://www.linkedin.com/in/mturilli) [:octicons-mark-github-16:](https://github.com/mturilli) | 2021-2025
 
 ## Visiting Faculty
 
