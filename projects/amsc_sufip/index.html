@@ -21,7 +21,7 @@
     
     
       
-        <title>American Science Cloud Scientific User Facility -Infrastructure Partnership - CSD Portfolio and Activities Catalog</title>
+        <title>AmSC SUF IP: American Science Cloud Scientific User Facility Infrastructure Partnership - CSD Portfolio and Activities Catalog</title>
       
     
     
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#project-title" class="md-skip">
+        <a href="#american-science-cloud-scientific-user-facility-infrastructure-partnership-amsc-suf-ip" class="md-skip">
           Skip to content
         </a>
       
@@ -109,7 +109,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              American Science Cloud Scientific User Facility -Infrastructure Partnership
+              AmSC SUF IP: American Science Cloud Scientific User Facility Infrastructure Partnership
             
           </span>
         </div>
@@ -668,10 +668,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#team" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Team
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
       
         References
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#demonstrations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Demonstrations
       
     </span>
   </a>
@@ -709,30 +731,35 @@
   
 
 
-<h1 id="project-title">Project Title</h1>
+<h1 id="american-science-cloud-scientific-user-facility-infrastructure-partnership-amsc-suf-ip">American Science Cloud Scientific User Facility Infrastructure Partnership (AmSC SUF IP)</h1>
 <h2 id="description">Description</h2>
-<p>Nuclear physics experiments will increasingly rely on computing resources distributed across facilities to process and analyze detector data.  However, the software infrastructure to enable such data and analysis workflows is still lacking. This is a cross-facility streaming workflow developed as a nuclear physics demonstrator for the American Science Cloud Scientific User Facilities Infrastructure Partnership (AmSC SUF-IP). The workflow uses the ESnet--Jefferson Lab FPGA Accelerated Transport (EJFAT) service and its segmentation and reassembly library, E2SAR, to distribute event batches to parallel workers and return reduced results for monitoring. We evaluate transport performance using synthetic data transferred between Brookhaven National Laboratory and NERSC Perlmutter, and measure application performance using reconstructed GlueX events. The synthetic benchmarks show that event delivery depends on the receiver configuration and improves with a larger receiver buffer in the configurations tested. With GlueX data, the workflow reached a sender bandwidth of 40 Gbit/s from a single node at BNL and a reported processing rate of approximately 80,000 event instances per second on a single compute node at NERSC Perlmutter.</p>
+<p>The <a href="https://amsc.energy.gov">American Science Cloud</a> (AmSC) Scientific User Facility Infrastructure Partnership (SUF IP) is a U.S. Department of Energy (DOE) multi-laboratory initiative designed to link the nation's premier experimental user facilities with high-performance computing (HPC) and AI services under a unified, federated cloud environment. In domains such as nuclear physics, experiments increasingly rely on computing resources distributed across facilities to process and analyze large detector datasets, yet the software infrastructure needed to orchestrate low-latency, cross-facility data and analysis workflows remains limited.</p>
+<p>As a nuclear physics demonstrator for AmSC SUF IP, Brookhaven National Laboratory (BNL) and Thomas Jefferson National Accelerator Facility (Jefferson Lab) are developing a cross-facility, UDP-based streaming workflow for near-real-time detector data delivery and processing. The workflow uses the ESnet–Jefferson Lab FPGA Accelerated Transport (EJFAT) service and its segmentation and reassembly library, E2SAR, to distribute detector event batches over wide-area networks to parallel compute workers and return reduced results for live monitoring.</p>
+<p>Transport and application performance have been evaluated across DOE experimental and computing facilities, including streaming transfers from BNL to NERSC Perlmutter and from BNL to Jefferson Lab. Synthetic transport benchmarks between BNL and NERSC Perlmutter show that event delivery depends on receiver configuration and improves with larger receiver buffers in the tested setups. In application benchmarks using reconstructed GlueX events, the workflow reached a sender bandwidth of 40 Gbit/s from a single node at BNL and a reported processing rate of approximately 80,000 event instances per second on a single compute node at NERSC Perlmutter.</p>
+<h2 id="team">Team</h2>
+<ul>
+<li><strong>Brookhaven National Laboratory</strong> — Meifeng Lin, Mohammad Atif</li>
+<li><strong>Thomas Jefferson National Accelerator Facility (Jefferson Lab)</strong> — David Lawrence, Michael Nycz, Nathan Brei</li>
+</ul>
 <h2 id="references">References</h2>
 <ul>
-<li><a href="https://github.com/atif4461/AmSC_SUF_IP">Project GitHub</a></li>
-<li>BNL Team<ul>
-<li>Meifeng Lin</li>
-<li>Mohammad Atif</li>
+<li><a href="https://amsc.energy.gov">American Science Cloud Website</a></li>
+<li><a href="https://docs.amsc.energy.gov">American Science Cloud Documentation</a></li>
+<li><a href="https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-platform">Official DOE Genesis Mission Platform Page</a></li>
+<li><a href="https://github.com/JeffersonLab/ejfat">EJFAT GitHub</a></li>
+<li><a href="https://github.com/JeffersonLab/E2SAR">E2SAR GitHub</a></li>
 </ul>
-</li>
-<li>Jefferson Lab Team<ul>
-<li>David Lawrence</li>
-<li>Michael Nycz</li>
-<li>Nathan Brei</li>
-</ul>
-</li>
-</ul>
-<h2 id="artifacts">Artifacts</h2>
-<p>BNL to NERSC Perlmutter streaming transfer:</p>
+<h2 id="demonstrations">Demonstrations</h2>
+<p><strong>BNL to NERSC Perlmutter streaming transfer:</strong></p>
 <video controls width="70%" src="../../assets/videos/bnl2nersc_trim.mp4"></video>
 
-<p>BNL to Jefferson Lab streaming transfer:</p>
+<p><strong>BNL to Jefferson Lab streaming transfer:</strong></p>
 <video controls width="70%" src="../../assets/videos/bnl2jlab_trim.mp4"></video>
+
+<h2 id="artifacts">Artifacts</h2>
+<ul>
+<li><a href="https://github.com/atif4461/AmSC_SUF_IP">AmSC SUF IP Demonstrator</a> - Cross-facility streaming workflow software, web-based monitoring interface, and EJFAT/E2SAR sender and receiver benchmark scripts.</li>
+</ul>
 
 
 
