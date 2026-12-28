@@ -23,3 +23,6 @@ BNL contributes to PESO's integration and workflow-technology activities. The BN
 - [GitHub (BNL Team)](https://github.com/BNL-PESO-Hub)
 - [CASS Website](https://cass.community)
 - [RADICAL-Cybertools Website](https://radical-cybertools.github.io)
+
+## Talks and Posters
+- Titov, M. (2026, October). *Reproducible Learning Artifacts for AI-Enabled Science*. Poster presented at New York Scientific Data Summit 2026 (NYSDS 2026). [https://doi.org/10.5281/zenodo.23322939](https://doi.org/10.5281/zenodo.23322939)

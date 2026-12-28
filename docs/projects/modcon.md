@@ -4,7 +4,7 @@ summary: "A DOE-led consortium that accelerates the development of next-generati
 website_url: ""
 github_url: "https://github.com/AI-ModCon"
 docs_url: ""
-is_active: true
+is_active: false
 ---
 # The Transformational AI Models Consortium (ModCon)
 

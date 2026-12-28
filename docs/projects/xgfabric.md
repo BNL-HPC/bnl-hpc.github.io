@@ -4,7 +4,7 @@ summary: "A DOE ASCR project developing an end-to-end, adaptive platform that co
 website_url: "https://sites.google.com/view/xgfabric"
 github_url: "https://github.com/radical-collaboration/xGFabric"
 docs_url: ""
-is_active: true
+is_active: false
 ---
 # Coupling Sensor Networks and HPC Facilities with Advanced Wireless Networks for Near-Real-Time Simulation of Digital Agriculture (xGFabric)
 
