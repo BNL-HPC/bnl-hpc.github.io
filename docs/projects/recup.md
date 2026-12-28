@@ -4,7 +4,7 @@ summary: "RECUP develops scalable metadata and provenance methods for reproducib
 website_url: ""
 github_url: "https://github.com/RECUP-DOE"
 docs_url: ""
-is_active: true
+is_active: false
 ---
 # Scalable Metadata and Provenance for Reproducible Hybrid Workflows (RECUP)
 
